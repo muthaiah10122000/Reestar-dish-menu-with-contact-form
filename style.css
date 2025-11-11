@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+
+    font-family: sans-serif;
+}
+
+.navbar {
+
+
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+
+}
+
+.items img {
+
+    width: 200px;
+    height: 300px;
+}
+
+.items {
+
+    padding: 10px;
+    border: solid 3px black;
+    margin: 10px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 5px;
+}
+
+.purchaseitems {
+
+    display: flex;
+    justify-content: center;
+}
+
+.items button {
+
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+.contactform {
+
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    align-items: center;
+
+}
+
+
+
+.formcontents {
+
+    padding: 5px;
+}
+
+.submitbutton {
+
+
+    background-color: yellowgreen;
+    color: white;
+    padding: 10px;
+    border: solid 1px white;
+    width: 600px;
+    margin: 5px;
+}
+
+.contactfields input {
+
+    padding: 5px;
+
+}
+
